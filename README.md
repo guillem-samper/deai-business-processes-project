@@ -1,0 +1,15 @@
+# Responsible AI
+
+This repository contains the code, data, and notebooks for the Responsible AI project.
+
+## Quick start
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then clone the repository and install the project dependencies:
+
+```bash
+git clone https://github.com/guillem-samper/deai-business-processes-project.git
+cd deai-business-processes-project
+uv sync
+```
+
+For detailed instructions on environment setup, notebook configuration, repository structure, and data paths, see the [setup guide](documentation/1.SetUp.md).

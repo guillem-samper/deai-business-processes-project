@@ -1,17 +1,32 @@
 [project]
-name = "deai-business-proesses-project"
+name = "responsible_ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "Responsible AI project"
 readme = "README.md"
 authors = [
-    { name = "guillem-samper", email = "gsamper2@gmail.com" }
+    { name = "guillem-samper"}
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pandas>=3.1.1",
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
-deai-business-proesses-project = "deai_business_proesses_project:main"
+deai-business-proesses-project = "responsible_ai:main"
 
 [build-system]
 requires = ["uv_build>=0.12.17,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "commitizen>=4.19.4",
+    "pre-commit>=4.7.0",
+]
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+version = "0.1.0"
+tag_format = "v$version"
+version_files = ["pyproject.toml:version"]
