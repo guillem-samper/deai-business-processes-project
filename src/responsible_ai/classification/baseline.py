@@ -59,7 +59,7 @@ def read_adult(path):
     return frame
 
 
-# splits the adult dataset into train, validation and test sets
+# splits the adult dataset into train, validation (not used tho) and test sets
 # use 80/20 split, fixed seed, and stratified sampling to preserve the target distribution
 def load_splits(data_dir=Path("data/raw")):
     development = read_adult(data_dir / "adult.data")
@@ -88,6 +88,12 @@ def build_model():
         ("classifier", LogisticRegression(max_iter=1000)),
     ])
 
+def print_metrics(actual, predicted):
+    print(f"Accuracy:          {accuracy_score(actual, predicted):.4f}")
+    print(f"Balanced accuracy: {balanced_accuracy_score(actual, predicted):.4f}")
+    print(f"Positive-class F1: {f1_score(actual, predicted):.4f}")
+    print("Confusion matrix, rows actual and columns predicted:")
+    print(confusion_matrix(actual, predicted, labels=[0, 1]))
 
 def main():
     train, validation, test = load_splits()
@@ -98,11 +104,8 @@ def main():
     actual = test["target"]
     predicted = model.predict(features(test))
 
-    print(f"Accuracy:          {accuracy_score(actual, predicted):.4f}")
-    print(f"Balanced accuracy: {balanced_accuracy_score(actual, predicted):.4f}")
-    print(f"Positive-class F1: {f1_score(actual, predicted):.4f}")
-    print("Confusion matrix, rows actual and columns predicted:")
-    print(confusion_matrix(actual, predicted, labels=[0, 1]))
+    print("\nMetrics on the test set:")
+    print_metrics(actual, predicted)
 
 
 if __name__ == "__main__":
