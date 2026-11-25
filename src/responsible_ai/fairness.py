@@ -7,7 +7,7 @@ from sklearn.metrics import (
     f1_score,
 )
 
-from responsible_ai.classification.baseline import build_model, features, load_splits, print_metrics
+from responsible_ai.baseline import build_model, features, load_splits, print_metrics
 
 PROTECTED = ["age_group", "sex"]
 
