@@ -1,0 +1,26 @@
+name: adult-baseline-sci
+initialize:
+  plugins:
+    sci:
+      path: builtin
+      method: Sci
+      config:
+        functional-unit: functional-unit
+tree:
+  children:
+    training-provider:
+      pipeline:
+        compute: [sci]
+      inputs:
+        - timestamp: "2026-11-26T12:00:00Z"
+          duration: 8.038343
+          carbon: 0.013241762956
+          functional-unit: 100
+    inference-consumer:
+      pipeline:
+        compute: [sci]
+      inputs:
+        - timestamp: "2026-11-26T12:05:00Z"
+          duration: 1.166769
+          carbon: 0.001925249190
+          functional-unit: 1628.100000
