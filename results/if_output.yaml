@@ -1,0 +1,52 @@
+name: adult-baseline-sci
+initialize:
+  plugins:
+    sci:
+      path: builtin
+      method: Sci
+      config:
+        functional-unit: functional-unit
+execution:
+  command: >-
+    /opt/homebrew/Cellar/node/26.13.1_4/bin/node /opt/homebrew/bin/if-run
+    --manifest results/if_manifest.yml --output results/if_output.yml
+  environment:
+    if-version: 1.1.1
+    os: macOS
+    os-version: 26.7.3
+    node-version: 26.13.1
+    date-time: 2026-11-26T15:09:36.130Z (UTC)
+    dependencies: []
+  status: success
+tree:
+  children:
+    training-provider:
+      pipeline:
+        compute:
+          - sci
+      inputs:
+        - timestamp: '2026-11-26T12:00:00Z'
+          duration: 8.038343
+          carbon: 0.013241762956
+          functional-unit: 100
+      outputs:
+        - timestamp: '2026-11-26T12:00:00Z'
+          duration: 8.038343
+          carbon: 0.013241762956
+          functional-unit: 100
+          sci: 0.00013241762956000001
+    inference-consumer:
+      pipeline:
+        compute:
+          - sci
+      inputs:
+        - timestamp: '2026-11-26T12:05:00Z'
+          duration: 1.166769
+          carbon: 0.00192524919
+          functional-unit: 1628.1
+      outputs:
+        - timestamp: '2026-11-26T12:05:00Z'
+          duration: 1.166769
+          carbon: 0.00192524919
+          functional-unit: 1628.1
+          sci: 0.000001182512861617837
