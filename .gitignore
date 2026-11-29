@@ -15,3 +15,5 @@ wheels/
 
 # vscode extension
 .history
+
+.vscode/
