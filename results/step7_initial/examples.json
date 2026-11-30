@@ -1,0 +1,434 @@
+[
+  {
+    "row_id": "adult.test:5953",
+    "selection": "confident_error",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.0019045246019888389,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.9980954753980111,
+      "intercept": -1.8023431377000352,
+      "log_odds": -6.26161651379374,
+      "other_contributions_sum": -1.478064068753544,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "categorical__relationship_Own-child",
+          "label": "relationship Own-child",
+          "log_odds_contribution": -1.1507011605947992,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Never-married",
+          "label": "marital status Never-married",
+          "log_odds_contribution": -1.1306829417179656,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__occupation_Other-service",
+          "label": "occupation Other-service",
+          "log_odds_contribution": -0.6998252050273963,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 99.8%. Among the largest contributions, relationship Own-child pushes toward at most $50K; marital status Never-married pushes toward at most $50K; occupation Other-service pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts an income of at most $50K with a high probability of 99.8%. The top contributors are those who have a child (categorical relationship Own-child) and are never married (marital status Never-married). These individuals are more likely to earn less than $50K compared to those in other categories.",
+      "finish_reason": "stop",
+      "latency_seconds": 4.261613699956797,
+      "usage": {
+        "prompt_tokens": 402,
+        "completion_tokens": 72
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"at most $50K\", \"predicted_class_probability\": 0.9980954753980111, \"top_contributions\": [{\"feature\": \"categorical__relationship_Own-child\", \"label\": \"relationship Own-child\", \"log_odds_contribution\": -1.1507011605947992, \"direction\": \"toward at most $50K\"}, {\"feature\": \"categorical__marital_status_Never-married\", \"label\": \"marital status Never-married\", \"log_odds_contribution\": -1.1306829417179656, \"direction\": \"toward at most $50K\"}, {\"feature\": \"categorical__occupation_Other-service\", \"label\": \"occupation Other-service\", \"log_odds_contribution\": -0.6998252050273963, \"direction\": \"toward at most $50K\"}]}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:10408",
+    "selection": "confident_error",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.0021733174442184556,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.9978266825557816,
+      "intercept": -1.8023431377000352,
+      "log_odds": -6.129324820154927,
+      "other_contributions_sum": -1.343825895520077,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "categorical__relationship_Own-child",
+          "label": "relationship Own-child",
+          "log_odds_contribution": -1.1507011605947992,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Never-married",
+          "label": "marital status Never-married",
+          "log_odds_contribution": -1.1306829417179656,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__hours_per_week",
+          "label": "weekly working hours",
+          "log_odds_contribution": -0.7017716846220499,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 99.8%. Among the largest contributions, relationship Own-child pushes toward at most $50K; marital status Never-married pushes toward at most $50K; weekly working hours pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts an income of at most $50K with a high probability of 99.78%. The top contributors are those who have never been married (log odds contribution: -1.13) and work less than 7 hours per week (log odds contribution: -0.70). These factors suggest that individuals in these categories may earn their income below or at most $50K.",
+      "finish_reason": "stop",
+      "latency_seconds": 5.077419299981557,
+      "usage": {
+        "prompt_tokens": 400,
+        "completion_tokens": 87
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"at most $50K\", \"predicted_class_probability\": 0.9978266825557816, \"top_contributions\": [{\"feature\": \"categorical__relationship_Own-child\", \"label\": \"relationship Own-child\", \"log_odds_contribution\": -1.1507011605947992, \"direction\": \"toward at most $50K\"}, {\"feature\": \"categorical__marital_status_Never-married\", \"label\": \"marital status Never-married\", \"log_odds_contribution\": -1.1306829417179656, \"direction\": \"toward at most $50K\"}, {\"feature\": \"numeric__hours_per_week\", \"label\": \"weekly working hours\", \"log_odds_contribution\": -0.7017716846220499, \"direction\": \"toward at most $50K\"}]}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:14297",
+    "selection": "confident_correct",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 8.674654045391396e-05,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.9999132534595461,
+      "intercept": -1.8023431377000352,
+      "log_odds": -9.352433269123148,
+      "other_contributions_sum": -3.175734805157275,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "numeric__education_num",
+          "label": "education level",
+          "log_odds_contribution": -1.9397987502361367,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__occupation_Priv-house-serv",
+          "label": "occupation Priv-house-serv",
+          "log_odds_contribution": -1.5399959799548952,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__hours_per_week",
+          "label": "weekly working hours",
+          "log_odds_contribution": -0.8945605960748058,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 100.0%. Among the largest contributions, education level pushes toward at most $50K; occupation Priv-house-serv pushes toward at most $50K; weekly working hours pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts an income of at most $50K with a high probability of 99.99%. The top contributors are those who have completed higher education (education level), work in the Priv-house-serv occupation (occupation Priv-house-serv), and have worked less than 8 hours per week (weekly working hours). These factors contribute towards earning between $50K and $100K.",
+      "finish_reason": "stop",
+      "latency_seconds": 5.022337300004438,
+      "usage": {
+        "prompt_tokens": 394,
+        "completion_tokens": 86
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"at most $50K\", \"predicted_class_probability\": 0.9999132534595461, \"top_contributions\": [{\"feature\": \"numeric__education_num\", \"label\": \"education level\", \"log_odds_contribution\": -1.9397987502361367, \"direction\": \"toward at most $50K\"}, {\"feature\": \"categorical__occupation_Priv-house-serv\", \"label\": \"occupation Priv-house-serv\", \"log_odds_contribution\": -1.5399959799548952, \"direction\": \"toward at most $50K\"}, {\"feature\": \"numeric__hours_per_week\", \"label\": \"weekly working hours\", \"log_odds_contribution\": -0.8945605960748058, \"direction\": \"toward at most $50K\"}]}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:3605",
+    "selection": "confident_error",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 0.9999888255557084,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.9999888255557084,
+      "intercept": -1.8023431377000352,
+      "log_odds": 11.401869972023917,
+      "other_contributions_sum": 1.149521210154761,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 12.4189895172353,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__native_country_South",
+          "label": "native country South",
+          "log_odds_contribution": -1.728121412895015,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__hours_per_week",
+          "label": "weekly working hours",
+          "log_odds_contribution": 1.3638237952289067,
+          "direction": "toward above $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 100.0%. Among the largest contributions, capital gain pushes toward above $50K; native country South pushes toward at most $50K; weekly working hours pushes toward above $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts that an individual earning more than $50,000 per year has a high probability of being from South America (99.999%). The top contributor indicates that individuals in South America are more likely to earn above $50,000 compared to those in other regions.",
+      "finish_reason": "stop",
+      "latency_seconds": 3.9558744999812916,
+      "usage": {
+        "prompt_tokens": 384,
+        "completion_tokens": 65
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"above $50K\", \"predicted_class_probability\": 0.9999888255557084, \"top_contributions\": [{\"feature\": \"numeric__capital_gain\", \"label\": \"capital gain\", \"log_odds_contribution\": 12.4189895172353, \"direction\": \"toward above $50K\"}, {\"feature\": \"categorical__native_country_South\", \"label\": \"native country South\", \"log_odds_contribution\": -1.728121412895015, \"direction\": \"toward at most $50K\"}, {\"feature\": \"numeric__hours_per_week\", \"label\": \"weekly working hours\", \"log_odds_contribution\": 1.3638237952289067, \"direction\": \"toward above $50K\"}]}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:4387",
+    "selection": "confident_error",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 0.9762578247079652,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.9762578247079652,
+      "intercept": -1.8023431377000352,
+      "log_odds": 3.716473701379239,
+      "other_contributions_sum": -2.4254795251939063,
+      "reconstruction_error": 8.881784197001252e-16,
+      "top_contributions": [
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 10.192790031985492,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Never-married",
+          "label": "marital status Never-married",
+          "log_odds_contribution": -1.1306829417179656,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__education_num",
+          "label": "education level",
+          "log_odds_contribution": -1.1178107259943468,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 97.6%. Among the largest contributions, capital gain pushes toward above $50K; marital status Never-married pushes toward at most $50K; education level pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts that an individual earning more than $50,000 per year has a high probability of being classified as having a higher income category (e.g., \"above $50K\"). The top contributor indicates that individuals with a lower education level are more likely to earn less than $50,000 per year, while those with a higher education level have a higher likelihood of earning more than $50,000 per year.",
+      "finish_reason": "stop",
+      "latency_seconds": 5.547044000006281,
+      "usage": {
+        "prompt_tokens": 392,
+        "completion_tokens": 96
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"above $50K\", \"predicted_class_probability\": 0.9762578247079652, \"top_contributions\": [{\"feature\": \"numeric__capital_gain\", \"label\": \"capital gain\", \"log_odds_contribution\": 10.192790031985492, \"direction\": \"toward above $50K\"}, {\"feature\": \"categorical__marital_status_Never-married\", \"label\": \"marital status Never-married\", \"log_odds_contribution\": -1.1306829417179656, \"direction\": \"toward at most $50K\"}, {\"feature\": \"numeric__education_num\", \"label\": \"education level\", \"log_odds_contribution\": -1.1178107259943468, \"direction\": \"toward at most $50K\"}]}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:6295",
+    "selection": "confident_correct",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.999999999999998,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.999999999999998,
+      "intercept": -1.8023431377000352,
+      "log_odds": 33.833987533486436,
+      "other_contributions_sum": 2.1616942733101383,
+      "reconstruction_error": 7.105427357601002e-15,
+      "top_contributions": [
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 30.527571858167505,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "numeric__education_num",
+          "label": "education level",
+          "log_odds_contribution": 1.6221493548116186,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Married-civ-spouse",
+          "label": "marital status Married-civ-spouse",
+          "log_odds_contribution": 1.3249151848972072,
+          "direction": "toward above $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 100.0%. Among the largest contributions, capital gain pushes toward above $50K; education level pushes toward above $50K; marital status Married-civ-spouse pushes toward above $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts that an individual earning more than $50,000 per year has a high probability of being classified as above $50K. The top contributor in this direction is capital gains, with a log-odds contribution of 30.53. Additionally, education level contributes positively (1.62) and marital status contributes negatively (1.32).",
+      "finish_reason": "stop",
+      "latency_seconds": 4.727258499944583,
+      "usage": {
+        "prompt_tokens": 394,
+        "completion_tokens": 81
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"above $50K\", \"predicted_class_probability\": 0.999999999999998, \"top_contributions\": [{\"feature\": \"numeric__capital_gain\", \"label\": \"capital gain\", \"log_odds_contribution\": 30.527571858167505, \"direction\": \"toward above $50K\"}, {\"feature\": \"numeric__education_num\", \"label\": \"education level\", \"log_odds_contribution\": 1.6221493548116186, \"direction\": \"toward above $50K\"}, {\"feature\": \"categorical__marital_status_Married-civ-spouse\", \"label\": \"marital status Married-civ-spouse\", \"log_odds_contribution\": 1.3249151848972072, \"direction\": \"toward above $50K\"}]}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:11315",
+    "selection": "near_boundary",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 0.5000379724596232,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.5000379724596232,
+      "intercept": -1.8023431377000352,
+      "log_odds": 0.00015188983878489104,
+      "other_contributions_sum": 0.4451711801626319,
+      "reconstruction_error": 4.440892098500626e-16,
+      "top_contributions": [
+        {
+          "feature": "categorical__marital_status_Married-civ-spouse",
+          "label": "marital status Married-civ-spouse",
+          "log_odds_contribution": 1.3249151848972072,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 0.6406509239656062,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__sex_Female",
+          "label": "sex Female",
+          "log_odds_contribution": -0.6082422614866249,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 50.0%. Among the largest contributions, marital status Married-civ-spouse pushes toward above $50K; capital gain pushes toward above $50K; sex Female pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts that an individual with a high income of over $50K has a higher likelihood of being married-civ-spouse (probability 0.5000) compared to those earning less than $50K (probability 0.5000). The top contributor in terms of income direction is towards above $50K, indicating that individuals with higher incomes are more likely to be married-civ-spouse. Additionally, there is a positive association between capital gains and income, suggesting that higher-income earners tend to have greater wealth accumulation. Lastly, there is a negative association between gender and income, implying that men generally earn less than women.",
+      "finish_reason": "stop",
+      "latency_seconds": 7.214938199962489,
+      "usage": {
+        "prompt_tokens": 398,
+        "completion_tokens": 137
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"above $50K\", \"predicted_class_probability\": 0.5000379724596232, \"top_contributions\": [{\"feature\": \"categorical__marital_status_Married-civ-spouse\", \"label\": \"marital status Married-civ-spouse\", \"log_odds_contribution\": 1.3249151848972072, \"direction\": \"toward above $50K\"}, {\"feature\": \"numeric__capital_gain\", \"label\": \"capital gain\", \"log_odds_contribution\": 0.6406509239656062, \"direction\": \"toward above $50K\"}, {\"feature\": \"categorical__sex_Female\", \"label\": \"sex Female\", \"log_odds_contribution\": -0.6082422614866249, \"direction\": \"toward at most $50K\"}]}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:7079",
+    "selection": "near_boundary",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.4998428576712901,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.5001571423287099,
+      "intercept": -1.8023431377000352,
+      "log_odds": -0.000628569335535234,
+      "other_contributions_sum": -0.16683250470913388,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "categorical__marital_status_Married-civ-spouse",
+          "label": "marital status Married-civ-spouse",
+          "log_odds_contribution": 1.3249151848972072,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "numeric__capital_loss",
+          "label": "capital loss",
+          "log_odds_contribution": 1.136852235685115,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__sex_Male",
+          "label": "sex Male",
+          "log_odds_contribution": -0.4932203475086884,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 50.0%. Among the largest contributions, marital status Married-civ-spouse pushes toward above $50K; capital loss pushes toward above $50K; sex Male pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts an income of at most $50K with a probability of 0.500157. The top contributors are those who are married-civ-spouse (probability = 1.325) and have positive capital losses (probability = 1.137). These individuals are more likely to earn less than $50K but still within the range of incomes above $50K.",
+      "finish_reason": "stop",
+      "latency_seconds": 5.0340632000006735,
+      "usage": {
+        "prompt_tokens": 398,
+        "completion_tokens": 90
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Translate the supplied classifier evidence into a short explanation\nfor a nontechnical reader. Use only the evidence. Say what income class the model\npredicts and that its probability is a model estimate, not a guarantee. Describe\nthe three listed contributions and their directions toward income above or at\nmost $50K. Directions refer to ABOVE $50K, even if the predicted class is at most\n$50K. Do not interpret contribution magnitudes as probability percentage points.\nDo not invent personal facts, ground truth, advice, or causal explanations.\nSay that age and sex inputs were randomized for privacy. Explain that this\ndescribes the model's associations, not why a person earns their income.\nWrite one concise paragraph, no equations, no extra features, no bullet points."
+        },
+        {
+          "role": "user",
+          "content": "{\"prediction\": \"at most $50K\", \"predicted_class_probability\": 0.5001571423287099, \"top_contributions\": [{\"feature\": \"categorical__marital_status_Married-civ-spouse\", \"label\": \"marital status Married-civ-spouse\", \"log_odds_contribution\": 1.3249151848972072, \"direction\": \"toward above $50K\"}, {\"feature\": \"numeric__capital_loss\", \"label\": \"capital loss\", \"log_odds_contribution\": 1.136852235685115, \"direction\": \"toward above $50K\"}, {\"feature\": \"categorical__sex_Male\", \"label\": \"sex Male\", \"log_odds_contribution\": -0.4932203475086884, \"direction\": \"toward at most $50K\"}]}"
+        }
+      ]
+    }
+  }
+]

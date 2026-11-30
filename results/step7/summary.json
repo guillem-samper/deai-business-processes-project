@@ -1,0 +1,23 @@
+{
+  "epsilon": 2,
+  "seeds": [
+    101,
+    103
+  ],
+  "backend": "transformers_cpu",
+  "llm_model": "tmp/qwen-model",
+  "llm_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "case_count": 8,
+  "temperature": 0,
+  "generation_seed": 42,
+  "prompt_sha256": "a39288dcaf6abf7ac1899061af8d8ed2e7d073f29bdf2de7581ac1b82bf73a22",
+  "max_reconstruction_error": 7.105427357601002e-15,
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "5.24.1"
+  }
+}
