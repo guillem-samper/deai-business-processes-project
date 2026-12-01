@@ -17,3 +17,6 @@ wheels/
 .history
 
 .vscode/
+
+# Local downloads and experiment tooling
+/tmp/

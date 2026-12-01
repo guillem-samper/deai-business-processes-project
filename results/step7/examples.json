@@ -1,0 +1,434 @@
+[
+  {
+    "row_id": "adult.test:5953",
+    "selection": "confident_error",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.0019045246019888389,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.9980954753980111,
+      "intercept": -1.8023431377000352,
+      "log_odds": -6.26161651379374,
+      "other_contributions_sum": -1.478064068753544,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "categorical__relationship_Own-child",
+          "label": "being recorded as a child of the householder",
+          "log_odds_contribution": -1.1507011605947992,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Never-married",
+          "label": "the marital status category Never-married",
+          "log_odds_contribution": -1.1306829417179656,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__occupation_Other-service",
+          "label": "the Other-service occupation category",
+          "log_odds_contribution": -0.6998252050273963,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 99.8%. Among the largest contributions, being recorded as a child of the householder pushes toward at most $50K; the marital status category Never-married pushes toward at most $50K; the Other-service occupation category pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts income at most $50K with an estimated probability of 99.8%, reflecting factors such as being recorded as a child of the householder, marital status, and other service occupations pushing towards this level. The model's predictions are influenced by these factors, but they do not imply causation between individuals' characteristics and their incomes.",
+      "finish_reason": "stop",
+      "latency_seconds": 4.114968899986707,
+      "usage": {
+        "prompt_tokens": 255,
+        "completion_tokens": 73
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income at most $50K with an estimated probability of 99.8%. Among the largest contributions, being recorded as a child of the householder pushes toward at most $50K; the marital status category Never-married pushes toward at most $50K; the Other-service occupation category pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:10408",
+    "selection": "confident_error",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.0021733174442184556,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.9978266825557816,
+      "intercept": -1.8023431377000352,
+      "log_odds": -6.129324820154927,
+      "other_contributions_sum": -1.343825895520077,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "categorical__relationship_Own-child",
+          "label": "being recorded as a child of the householder",
+          "log_odds_contribution": -1.1507011605947992,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Never-married",
+          "label": "the marital status category Never-married",
+          "log_odds_contribution": -1.1306829417179656,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__hours_per_week",
+          "label": "weekly working hours",
+          "log_odds_contribution": -0.7017716846220499,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 99.8%. Among the largest contributions, being recorded as a child of the householder pushes toward at most $50K; the marital status category Never-married pushes toward at most $50K; weekly working hours pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts income at most $50K with an estimated probability of 99.8%, suggesting it favors individuals earning less than $50K. Among factors contributing to this prediction, being recorded as a child of the householder pushes towards at most $50K; the marital status category Never-married pushes toward at most $50K; and weekly working hours pushes toward at most $50K. The other factors and the model intercept also influence the outcome. Age and sex were randomized for privacy. This description highlights model associations rather than direct causes of income.",
+      "finish_reason": "stop",
+      "latency_seconds": 6.00120469997637,
+      "usage": {
+        "prompt_tokens": 253,
+        "completion_tokens": 120
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income at most $50K with an estimated probability of 99.8%. Among the largest contributions, being recorded as a child of the householder pushes toward at most $50K; the marital status category Never-married pushes toward at most $50K; weekly working hours pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:14297",
+    "selection": "confident_correct",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 8.674654045391396e-05,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.9999132534595461,
+      "intercept": -1.8023431377000352,
+      "log_odds": -9.352433269123148,
+      "other_contributions_sum": -3.175734805157275,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "numeric__education_num",
+          "label": "education level",
+          "log_odds_contribution": -1.9397987502361367,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "categorical__occupation_Priv-house-serv",
+          "label": "the private-household service occupation category",
+          "log_odds_contribution": -1.5399959799548952,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__hours_per_week",
+          "label": "weekly working hours",
+          "log_odds_contribution": -0.8945605960748058,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 100.0%. Among the largest contributions, education level pushes toward at most $50K; the private-household service occupation category pushes toward at most $50K; weekly working hours pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts income at most $50K with an estimated probability of 100.0%, indicating it favors individuals earning less than $50K. Among factors contributing to this prediction, education level (at most $50K) and private-household service occupation (at most $50K) are significant contributors. Weekly working hours (at most $50K) and age and sex (randomly assigned) influence the outcome. The model's predictions are based on these factors rather than direct comparisons between individuals.",
+      "finish_reason": "stop",
+      "latency_seconds": 5.491204099962488,
+      "usage": {
+        "prompt_tokens": 247,
+        "completion_tokens": 110
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income at most $50K with an estimated probability of 100.0%. Among the largest contributions, education level pushes toward at most $50K; the private-household service occupation category pushes toward at most $50K; weekly working hours pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:3605",
+    "selection": "confident_error",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 0.9999888255557084,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.9999888255557084,
+      "intercept": -1.8023431377000352,
+      "log_odds": 11.401869972023917,
+      "other_contributions_sum": 1.149521210154761,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 12.4189895172353,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__native_country_South",
+          "label": "native country South",
+          "log_odds_contribution": -1.728121412895015,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__hours_per_week",
+          "label": "weekly working hours",
+          "log_odds_contribution": 1.3638237952289067,
+          "direction": "toward above $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 100.0%. Among the largest contributions, capital gain pushes toward above $50K; native country South pushes toward at most $50K; weekly working hours pushes toward above $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts higher incomes up to $50K with an estimated probability of 100%, reflecting factors such as capital gains, native country, weekly working hours, and other contributing variables. The model's predictions are influenced by these factors, but they do not imply causation between individuals' characteristics and their income levels.",
+      "finish_reason": "stop",
+      "latency_seconds": 3.7095834999345243,
+      "usage": {
+        "prompt_tokens": 240,
+        "completion_tokens": 67
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income above $50K with an estimated probability of 100.0%. Among the largest contributions, capital gain pushes toward above $50K; native country South pushes toward at most $50K; weekly working hours pushes toward above $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:4387",
+    "selection": "confident_error",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 0.9762578247079652,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.9762578247079652,
+      "intercept": -1.8023431377000352,
+      "log_odds": 3.716473701379239,
+      "other_contributions_sum": -2.4254795251939063,
+      "reconstruction_error": 8.881784197001252e-16,
+      "top_contributions": [
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 10.192790031985492,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Never-married",
+          "label": "the marital status category Never-married",
+          "log_odds_contribution": -1.1306829417179656,
+          "direction": "toward at most $50K"
+        },
+        {
+          "feature": "numeric__education_num",
+          "label": "education level",
+          "log_odds_contribution": -1.1178107259943468,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 97.6%. Among the largest contributions, capital gain pushes toward above $50K; the marital status category Never-married pushes toward at most $50K; education level pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts income over $50K with an estimated probability of 97.6%, indicating capital gains are more likely than other factors. Marital status never-married contributes most significantly, while education levels push towards lower incomes. These factors influence the overall prediction but do not imply causality. The model's predictions are based on randomization and do not provide guarantees.",
+      "finish_reason": "stop",
+      "latency_seconds": 4.254261000081897,
+      "usage": {
+        "prompt_tokens": 243,
+        "completion_tokens": 77
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income above $50K with an estimated probability of 97.6%. Among the largest contributions, capital gain pushes toward above $50K; the marital status category Never-married pushes toward at most $50K; education level pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:6295",
+    "selection": "confident_correct",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.999999999999998,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.999999999999998,
+      "intercept": -1.8023431377000352,
+      "log_odds": 33.833987533486436,
+      "other_contributions_sum": 2.1616942733101383,
+      "reconstruction_error": 7.105427357601002e-15,
+      "top_contributions": [
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 30.527571858167505,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "numeric__education_num",
+          "label": "education level",
+          "log_odds_contribution": 1.6221493548116186,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__marital_status_Married-civ-spouse",
+          "label": "the marital status category Married-civ-spouse",
+          "log_odds_contribution": 1.3249151848972072,
+          "direction": "toward above $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 100.0%. Among the largest contributions, capital gain pushes toward above $50K; education level pushes toward above $50K; the marital status category Married-civ-spouse pushes toward above $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts higher than average income with a 100% confidence level. Among factors contributing to this outcome, capital gains are most significant (above $50K), followed by education level (above $50K) and marital status (Married-civ-spouse). The model also considers other variables but does not make causal claims. Age and sex were randomly assigned for privacy reasons.",
+      "finish_reason": "stop",
+      "latency_seconds": 4.273645900073461,
+      "usage": {
+        "prompt_tokens": 244,
+        "completion_tokens": 82
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income above $50K with an estimated probability of 100.0%. Among the largest contributions, capital gain pushes toward above $50K; education level pushes toward above $50K; the marital status category Married-civ-spouse pushes toward above $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:11315",
+    "selection": "near_boundary",
+    "actual_class": 0,
+    "evidence": {
+      "probability_above_50k": 0.5000379724596232,
+      "prediction": "above $50K",
+      "predicted_class_probability": 0.5000379724596232,
+      "intercept": -1.8023431377000352,
+      "log_odds": 0.00015188983878489104,
+      "other_contributions_sum": 0.4451711801626319,
+      "reconstruction_error": 4.440892098500626e-16,
+      "top_contributions": [
+        {
+          "feature": "categorical__marital_status_Married-civ-spouse",
+          "label": "the marital status category Married-civ-spouse",
+          "log_odds_contribution": 1.3249151848972072,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "numeric__capital_gain",
+          "label": "capital gain",
+          "log_odds_contribution": 0.6406509239656062,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__sex_Female",
+          "label": "the randomized sex category Female",
+          "log_odds_contribution": -0.6082422614866249,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income above $50K with an estimated probability of 50.0%. Among the largest contributions, the marital status category Married-civ-spouse pushes toward above $50K; capital gain pushes toward above $50K; the randomized sex category Female pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts income over $50K with an estimated probability of 50%, indicating it favors higher incomes among factors such as marital status (Married-civ-spouse) and capital gains (capital gain). The randomized sex category (Female) contributes significantly towards lower incomes, while other factors like age and gender are less influential.",
+      "finish_reason": "stop",
+      "latency_seconds": 3.6308612999273464,
+      "usage": {
+        "prompt_tokens": 247,
+        "completion_tokens": 69
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income above $50K with an estimated probability of 50.0%. Among the largest contributions, the marital status category Married-civ-spouse pushes toward above $50K; capital gain pushes toward above $50K; the randomized sex category Female pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  },
+  {
+    "row_id": "adult.test:7079",
+    "selection": "near_boundary",
+    "actual_class": 1,
+    "evidence": {
+      "probability_above_50k": 0.4998428576712901,
+      "prediction": "at most $50K",
+      "predicted_class_probability": 0.5001571423287099,
+      "intercept": -1.8023431377000352,
+      "log_odds": -0.000628569335535234,
+      "other_contributions_sum": -0.16683250470913388,
+      "reconstruction_error": 0.0,
+      "top_contributions": [
+        {
+          "feature": "categorical__marital_status_Married-civ-spouse",
+          "label": "the marital status category Married-civ-spouse",
+          "log_odds_contribution": 1.3249151848972072,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "numeric__capital_loss",
+          "label": "capital loss",
+          "log_odds_contribution": 1.136852235685115,
+          "direction": "toward above $50K"
+        },
+        {
+          "feature": "categorical__sex_Male",
+          "label": "the randomized sex category Male",
+          "log_odds_contribution": -0.4932203475086884,
+          "direction": "toward at most $50K"
+        }
+      ]
+    },
+    "reference_text": "The model predicts income at most $50K with an estimated probability of 50.0%. Among the largest contributions, the marital status category Married-civ-spouse pushes toward above $50K; capital loss pushes toward above $50K; the randomized sex category Male pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.",
+    "llm": {
+      "text": "The model predicts income at most $50K with an estimated probability of 50.0%, among which Marital-status-Civ-Spouse pushes toward above $50K, Capital-loss pushes toward above $50K, and Randomized-sex-Male pushes toward at most $50K. The other factors and model intercept also influence the outcome.",
+      "finish_reason": "stop",
+      "latency_seconds": 3.720958200050518,
+      "usage": {
+        "prompt_tokens": 248,
+        "completion_tokens": 76
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "You simplify a verified explanation of an income classifier.\nRewrite the supplied statements as one short paragraph in plain English.\nPreserve the prediction, estimated probability and all three factor directions.\nEvery factor describes a contribution to this model's score, not a comparison\nbetween people. Factors may oppose the final prediction. Do not add information,\nfeature values, causes, thresholds, locations, recommendations or comparisons.\nNever infer that a person has children from their being a child of the householder.\nKeep the warnings about randomized age/sex, model associations and uncertainty.\nUse only the facts supplied. Do not write equations or introduce new numbers."
+        },
+        {
+          "role": "user",
+          "content": "{\"verified_explanation\": \"The model predicts income at most $50K with an estimated probability of 50.0%. Among the largest contributions, the marital status category Married-civ-spouse pushes toward above $50K; capital loss pushes toward above $50K; the randomized sex category Male pushes toward at most $50K. Other contributions and the model intercept also affect the result. Age and sex were randomized for privacy. This describes model associations, not causes of income; its probability is not a guarantee.\"}"
+        }
+      ]
+    }
+  }
+]

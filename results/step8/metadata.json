@@ -1,0 +1,29 @@
+{
+  "epsilon": 2,
+  "privacy_train_seeds": [
+    101,
+    201,
+    301
+  ],
+  "validation_seed_offset": 1,
+  "test_seed_offset": 2,
+  "split_sizes": [
+    26048,
+    6513,
+    16281
+  ],
+  "age_threshold": 40,
+  "audit_groups": "true age_group and sex",
+  "bootstrap_replicates": 500,
+  "bootstrap_seed": 42,
+  "calibration": "validation-only sigmoid; no test fitting or selection",
+  "confidence_threshold": 0.8,
+  "ece_bins": 10,
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}
