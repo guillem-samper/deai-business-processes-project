@@ -1,10 +1,10 @@
-# Responsible AI
+# Responsible AI (`deai-business-processes-project`)
 
-This repository contains the code, data, and notebooks for the Responsible AI project.
+Evaluation of a machine learning pipeline (UCI Adult Income dataset) across sustainability, fairness, privacy, explainability, and confidence-based deferral.
 
-## Quick start
+## Setup
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then clone the repository and install the project dependencies:
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then clone and sync dependencies:
 
 ```bash
 git clone https://github.com/guillem-samper/deai-business-processes-project.git
@@ -12,12 +12,16 @@ cd deai-business-processes-project
 uv sync
 ```
 
-For detailed instructions on environment setup, notebook configuration, repository structure, and data paths, see the [setup guide](documentation/1.SetUp.md).
+## Run Individual Modules
 
-## Parts 7 and 8
-
-- [Part 7: local LLM explanations](documentation/7.LLMExplainability.md)
-- [Part 8: confidence, calibration and subgroup exploration](documentation/8.FreeExploration.md)
-
-Both reuse the existing classifier and private-data pipeline. Commands, methods,
-results locations and limitations are documented in the guides above.
+```bash
+uv run python scripts/download_experiment_assets.py
+uv run python -m responsible_ai.baseline
+uv run python -m responsible_ai.sustainability
+uv run python -m responsible_ai.fairness
+uv run python -m responsible_ai.private
+uv run python -m responsible_ai.fairness_private
+uv run python -m responsible_ai.explainability
+uv run python -m responsible_ai.llm_explainability
+uv run python -m responsible_ai.exploration
+```
